@@ -23,9 +23,9 @@ article h3{display:flex;gap:12px;align-items:baseline;color:#074b3c;font-size:19
 h3 span{color:#a92c3f;font-size:14px}
 .jump{display:block;text-align:right;margin-top:12px}
 @media print{.jump{display:none}article+article{break-before:page}}
-</style>
+[hidden]{display:none!important}body{overflow-wrap:anywhere}.langs{display:flex;justify-content:center;padding-top:16px;gap:6px}.langs button{font:inherit;color:#064338;border:1px solid #298870;background:white;border-radius:2em;padding:4px 15px;cursor:pointer}.langs [aria-pressed=true]{background:#075d4d;color:white}.hero h1{max-width:68%;font-size:clamp(26px,5vw,40px)}@media(max-width:500px){nav a{font-size:12px;padding:5px 9px}}</style>
 </head>
-<body><main id="top">
+<body><div class="langs"><button lang="zh" onclick="selectLang(this.lang)">简体中文</button><button lang="en" onclick="selectLang(this.lang)">English</button><button lang="ja" onclick="selectLang(this.lang)">日本語</button></div><main id="top">
 <header>荔枝消消乐：水果益智大冒险<nav aria-label="政策与条款"><a href="#privacy">隐私权政策</a><a href="#terms">服务条款</a></nav></header>
 <div class="hero"><svg viewBox="0 0 300 230" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs><radialGradient id="fruit" cx=".32" cy=".23" r=".8"><stop stop-color="#ffaf68"/><stop offset=".55" stop-color="#ff4f4c"/><stop offset="1" stop-color="#be1744"/></radialGradient>
@@ -34,7 +34,7 @@ h3 span{color:#a92c3f;font-size:14px}
 <circle cx="167" cy="113" r="105" fill="#fff" opacity=".07"/><path d="M195 -5 Q167 72 89 119 M164 55 192 105 M160 59 147 166" stroke="#ffbf65" stroke-width="7" fill="none"/>
 <path d="M166 53Q86 -6 37 58Q98 83 166 53" fill="#9ae450"/><path d="M165 54Q237 14 278 84Q207 98 165 54" fill="#7cd747"/><path d="M44 55Q95 37 165 54Q212 47 268 81" stroke="#308448" stroke-width="3" fill="none"/>
 <use href="#berry" x="192" y="126"/><use href="#berry" x="92" y="122"/><use href="#berry" x="145" y="169"/>
-<path fill="#ffe698" d="M29 151l4 12 11 4-11 4-4 12-4-12-11-4 11-4zm225-48 4 12 11 4-11 4-4 12-4-12-11-4 11-4z"/></svg><small>LYCHEE MATCH</small><h1>隐私权政策<br>与服务条款</h1><div class="date">Android 版 · 更新于 2026 年 12 月 25 日</div></div>
+<path fill="#ffe698" d="M29 151l4 12 11 4-11 4-4 12-4-12-11-4 11-4zm225-48 4 12 11 4-11 4-4 12-4-12-11-4 11-4z"/></svg><small>LYCHEE MATCH</small><h1>隐私权政策<br>与服务条款</h1><div class="date">Android 版 · 更新于 2026 年 12 月 26 日</div></div>
 <article id="privacy" aria-labelledby="privacy-label"><h2 id="privacy-label">隐私权政策</h2><p class="intro"><b>无需账号，离线也能玩。</b> 开发者不收集或分享你的本机存档和排行榜成绩。游戏接入 Google 激励广告，广告服务会处理部分技术数据。</p>
 <section><h3><span>01</span>本机保存的内容</h3><p>关卡进度、游戏设置、道具状态、成就和单机排行榜成绩保存在本设备的应用存储中。我们不设在线排行榜，不将这些记录上传到开发者服务器，也不把这些记录提供给广告公司。共用设备的人可能看到本机成绩。</p></section>
 <section><h3><span>02</span>激励广告与联网</h3><p>游戏的联网功能用于 Google 提供的激励广告。你可以自行决定是否观看广告以使用相应道具。关闭网络仍可游玩基础关卡，依赖广告的道具可能暂时无法使用。</p><p>Google Mobile Ads SDK 会在应用启动时初始化。即使你没有点击观看，初始化过程也可能联网。按 Google 的说明，该 SDK 可能自动收集并与 Google 及相关广告合作方共享以下数据，用于广告投放与衡量、分析和防范欺诈。</p><ul><li><b>IP 地址</b>，可能用于估算大致位置。</li><li><b>应用互动信息</b>，例如应用启动、广告展示、点击和视频观看情况。</li><li><b>诊断信息</b>，例如崩溃日志、启动时间、卡顿及耗电情况。</li><li><b>设备或账号标识符</b>，例如在系统和配置允许时使用的广告 ID、应用集 ID。</li></ul><p>具体处理范围受设备、地区、广告配置和适用的同意选择影响。Google 说明该 SDK 通过 TLS 加密传输数据。详见 <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=zh-cn">Google 广告 SDK 数据披露</a>和 <a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私权政策</a>。</p></section>
@@ -46,8 +46,4 @@ h3 span{color:#a92c3f;font-size:14px}
 <section><h3><span>01</span>游戏内容与使用范围</h3><p>本游戏以高州荔枝和地方文化为主题，包含识荔枝、找荔枝、摘荔枝、装荔枝和售荔枝等休闲益智玩法。游戏本身不包含成人、色情、血腥或暴力内容，适合全年龄玩家。未成年人请在监护人指导下阅读条款，并在当地法律要求时取得监护人同意。</p></section>
 <section><h3><span>02</span>单机进度与排行榜</h3><p>游戏无需注册或登录。关卡进度和排行榜成绩保存在当前设备，仅供本机查看。游戏不提供联网排名、跨设备同步或云端恢复。卸载、清除应用数据或更换设备可能导致记录丢失。</p></section>
 <section><h3><span>03</span>激励广告与道具</h3><p>你可以自行选择是否观看 Google 激励广告。选择跳过不会影响基础关卡的正常游玩。需要观看广告的道具，按当次界面提示和广告服务返回的完成结果发放或启用。</p><p>断网、广告库存不足、提前关闭或播放中断时，可能无法获得本次奖励。广告无法加载时可稍后重试。游戏内道具和分数仅用于游戏，不能兑换现金或实物。广告服务的数据处理方式请查看<a href="#privacy">隐私权政策</a>。</p></section>
-<section><h3><span>04</span>文化内容与知识产权</h3><p>游戏中的荔枝品种、地标、美食、非遗及产业场景经过艺术化呈现，供娱乐和文化交流参考。实际出行请以景区或当地主管部门发布的信息为准。</p><p>游戏程序、美术、音乐、文字及标识的权利归开发者或相应权利人所有。你可以在个人设备上安装和游玩。除法律允许或已获授权的情形外，请勿复制发行游戏、冒用官方身份或将游戏素材用于商业用途。</p></section>
-<section><h3><span>05</span>更新、责任与联系</h3><p>我们可能为修复问题、适配设备或改善体验更新游戏。第三方广告的可用性受网络及服务状态影响。条款不限制你依法享有的消费者权益，也不排除开发者依法应承担的责任。</p><p>条款变更时，我们会更新本页，并按适用法律要求通知你。如有疑问或需要反馈奖励异常，请在 <a href="https://play.google.com/store/apps/details?id=com.shili.lycheematch&amp;hl=zh_CN">本游戏的 Google Play 页面</a>展开「应用支持」，通过其中的开发者邮箱联系我们。</p></section>
-<a class="jump" href="#privacy">返回隐私权政策 ↑</a></article>
-<footer>Lychee Match · com.shili.lycheematch<a href="#top">返回顶部 ↑</a></footer>
-</main></body></html>
+<section><h3><span>04</span>文化内容与知识产权</h3><p>游戏中的荔
